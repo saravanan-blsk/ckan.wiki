@@ -35,7 +35,7 @@ For more details please refer : [DataStore API](http://docs.ckan.org/en/latest/m
 #### Create a package(dataset):
     <ckan-url>/api/action/package_create
 
-This API takes numerous params for the package creation, an example payload is given below:
+This API takes numerous params for the package creation, The payload is given below:
 >{
 "name": "action_api_test",
 "description": "Testing the ckan action API",

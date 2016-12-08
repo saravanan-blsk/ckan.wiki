@@ -28,7 +28,7 @@ For more details please refer : [DataStore API](http://docs.ckan.org/en/latest/m
 
     <ckan-url>/api/3/action/resource_search?query=<Query>
 
-#### To get the metadata for a resource:
+#### To get the metadata of a resource:
     <ckan-url>/api/action/resource_show?id=<resourceID>
 
 ### Post Methods
